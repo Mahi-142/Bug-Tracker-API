@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Bug Tracker API 🐛
 
 A production-style RESTful API for tracking bugs across software projects.
@@ -37,3 +38,6 @@ Node.js · Express · PostgreSQL · Socket.io · Nodemailer · JWT · Jest
 | GET | /projects/:id/bugs/summary | Yes |
 | GET | /projects/:id/bugs/sla-breached | Yes |
 | GET | /projects/:id/bugs/:bugId/logs | Yes |
+=======
+# Bug-Tracker-API
+>>>>>>> 9f0a6e801be57d3adf498f286ac41d3796635852
