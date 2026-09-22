@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-# Bug Tracker API 🐛
+# Bug Tracker API 
 
 A production-style RESTful API for tracking bugs across software projects.
 Built with Node.js, Express, PostgreSQL, and Socket.io.
